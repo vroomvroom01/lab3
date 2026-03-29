@@ -1,0 +1,208 @@
+:root {
+    --bulls-red: #CE1141; 
+    --bulls-black: #000000;
+    --bulls-white: #FFFFFF;
+    --bg-light: #f4f4f4;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: var(--bg-light);
+    color: var(--bulls-black);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--bulls-red);
+    color: var(--bulls-white);
+    padding: 20px 0;
+    text-align: center;
+    border-bottom: 5px solid var(--bulls-black);
+}
+
+.header-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    height: 80px;
+    width: auto;
+}
+
+h1 {
+    font-family: 'Copperplate', 'Copperplate Gothic Bold', 'Copperplate Gothic Light', 'Times New Roman', serif;
+    font-size: 2.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+nav {
+    background-color: var(--bulls-black);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 15px 0;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: var(--bulls-white);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 5px 10px;
+    transition: color 0.3s, border-bottom 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--bulls-red);
+    border-bottom: 2px solid var(--bulls-red);
+}
+
+main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background-color: var(--bulls-white);
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-top: 4px solid var(--bulls-red);
+}
+
+h2 {
+    color: var(--bulls-red);
+    margin-bottom: 15px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}
+
+h3 {
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table th, table td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+table th {
+    background-color: var(--bulls-red);
+    color: var(--bulls-white);
+}
+
+.highlight-team {
+    background-color: #ffe6e6;
+    font-weight: bold;
+}
+
+.player-list {
+    list-style: none;
+    margin-top: 15px;
+}
+
+.player-list li {
+    margin-bottom: 10px;
+}
+
+.player-list a {
+    display: block;
+    background-color: var(--bulls-red);
+    color: var(--bulls-white);
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.player-list a:hover {/*коли курсор наводиться*/
+    background-color: var(--bulls-black);
+}
+
+.media-container {
+    display: flex;
+    flex-wrap: wrap;/* зліва на прави і вниз*/
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.audio-section, .video-section {
+    flex: 1;
+    min-width: 300px;
+}
+
+.styled {
+    width: 100%;    
+    height: auto;      
+    border: 3px solid var(--bulls-red);
+    border-radius: 10px;
+    display: block;
+    box-sizing: border-box;
+}
+
+audio {
+    width: 100%;
+    margin-top: 10px;
+}
+
+
+.player-profile {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.player-header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.player-photo {
+    width: 200px;
+    height: auto;
+    border-radius: 10px;
+    border: 3px solid var(--bulls-red);
+}
+
+.stats-table th {
+    background-color: var(--bulls-black);
+}
+
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--bulls-black);
+    color: var(--bulls-white);
+    margin-top: 40px;
+}
